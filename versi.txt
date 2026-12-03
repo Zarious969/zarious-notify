@@ -1,0 +1,728 @@
+versi=3.9
+kode=31
+sha256=f90d293577d4e860f7726798d3f6e6de58f43f9d0cfac75add713cc4d5e2971b
+ukuran=826113
+
+[3.9]
+[ Zarious Notify v3.9 | Kam, 3 Des 2026 ]
+
+▼ PEMBARUAN ▼
+- Notifikasi kini bisa ditandai lewat pita pada kartu di tab NOTIFIKASI SAYA & tanda ikut tersimpan pada cadangan
+- Tombol pita di baris cari untuk menampilkan hanya notifikasi yang ditandai
+- Kata yang dicari kini disorot pada kartu
+- Kotak pada GRAFIK NOTIFIKASI kini berjumlah 4 & bergantian antara PERIODE dan SEMUA setiap 5 detik
+- Perpindahan antar menu, dialog & pop-up kini memakai animasi milik aplikasi yang sama di setiap perangkat
+- Tombol roket baru untuk kembali ke atas & tombol headset kini melayang di kanan bawah
+- Tanda PEMBARUAN TERSEDIA kini menyatu dengan tombol unduh & ikon gerigi beranimasi saat pembaruan tersedia
+- Warna baru tema terang: putih kebiruan
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Label DITERIMA kini bernama TERSIMPAN & TERHAPUS kini bernama DIHAPUS
+- Label JUDUL / NAMA PENGIRIM & ISI / PESAN kini bernama PENGIRIM / JUDUL & PESAN / ISI
+- Pencarian kini hanya pada pengirim & pesan
+- Kotak APLIKASI & PENGIRIM pada menu utama kini ikut menghitung notifikasi yang sudah dihapus
+- Penulisan angka besar diseragamkan (JT+ / M+)
+- Seluruh warna merah kini seragam pada kedua tema
+- Urutan kotak pada menu SETELAN disesuaikan
+- Kartu pada layar Aplikasi Terbaru kini satu warna saat LARANG TANGKAPAN LAYAR aktif
+- Kursor pada LAPORKAN MASALAH kini hilang saat papan ketik ditutup
+- Roda filter lebih halus saat digeser pelan
+- Jarak, ukuran & teks pada beberapa kotak & dialog disesuaikan
+
+[3.9]
+[ Zarious Notify v3.9 | Thu, 3 Dec 2026 ]
+
+▼ UPDATES ▼
+- Notifications can now be marked with the ribbon on cards in the MY NOTIFICATIONS tab & marks are saved in backups
+- Ribbon button in the search row to show marked notifications only
+- Searched words are now highlighted on cards
+- NOTIFICATION CHART now has 4 boxes that alternate between PERIOD and ALL every 5 seconds
+- Moving between menus, dialogs & pop-ups now use the app's own animation, the same on every device
+- New rocket button to go back to the top & the headset button now floats at the bottom right
+- The UPDATE AVAILABLE sign is now part of the download button & the gear icon is animated when an update is available
+- New light theme colour: bluish white
+
+▼ FIXES & ADJUSTMENTS ▼
+- The RECEIVED label is now named SAVED
+- The TITLE / SENDER NAME & CONTENT / MESSAGE labels are now named SENDER / TITLE & MESSAGE / CONTENT
+- Search now covers sender & text only
+- The APPS & SENDERS boxes on the main menu now also count deleted notifications
+- Large numbers are written consistently (M+ / B+)
+- All reds are now uniform in both themes
+- The order of the boxes in the SETTINGS menu is adjusted
+- The card on the Recent Apps screen is now a single colour while BLOCK SCREEN CAPTURE is on
+- The cursor in REPORT A PROBLEM now disappears when the keyboard is closed
+- Filter wheel is smoother on a slow drag
+- Spacing, sizes & texts in several boxes & dialogs adjusted
+
+[3.8]
+[ Zarious Notify v3.8 | Rab, 2 Des 2026 ]
+
+▼ PEMBARUAN ▼
+- Fitur baru LARANG TANGKAPAN LAYAR pada kotak KEAMANAN & PRIVASI di menu SETELAN
+- Kunci aplikasi kini juga melindungi ANALISA NOTIFIKASI & SETELAN
+- Warna baru tema gelap: biru keunguan
+- Ukuran berkas pembaruan kini terlihat pada dialog pembaruan
+- Kotak UBAH TAMPILAN / TEMA kini bernama TAMPILAN & GAYA
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Penutup kunci aplikasi kini muncul saat aplikasi diperkecil ke layar Aplikasi Terbaru
+- Contoh kartu Sembunyikan pada GAMBAR PADA KARTU kini tampil dengan benar
+- Ruang kosong di bawah daftar notifikasi pada menu utama dihilangkan
+- Label titik grafik pada mode Tanggal kini dua baris
+- Pemeriksaan pembaruan otomatis kini paling sering 5 menit sekali
+- Jarak, ukuran & teks pada beberapa kotak & dialog disesuaikan
+
+[3.8]
+[ Zarious Notify v3.8 | Wed, 2 Dec 2026 ]
+
+▼ UPDATES ▼
+- New BLOCK SCREEN CAPTURE feature in the SECURITY & PRIVACY box in the SETTINGS menu
+- The app lock now also protects NOTIFICATION ANALYSIS & SETTINGS
+- New dark theme colour: purplish blue
+- The update file size is now shown in the update dialog
+- The CHANGE APPEARANCE / THEME box is now named APPEARANCE & STYLE
+
+▼ FIXES & ADJUSTMENTS ▼
+- The app lock cover now appears when the app is minimised to the Recent Apps screen
+- The Hide card example in IMAGES ON CARDS now displays correctly
+- The empty space below the notification list in the main menu is removed
+- The chart point label in Date mode now has two lines
+- The automatic update check now runs at most once every 5 minutes
+- Spacing, sizes & texts in several boxes & dialogs adjusted
+
+[3.7]
+[ Zarious Notify v3.7 | Rab, 2 Des 2026 ]
+
+▼ PEMBARUAN ▼
+- Menu baru LAPORKAN MASALAH untuk mengirim laporan & saran langsung dari aplikasi
+- Kotak LAPORKAN & DUKUNGAN pada menu SETELAN
+- Filter notifikasi kini berbentuk panel yang turun dari balik header
+- Logo baru Zarious Notify & warna biru logo pada tombol, grafik & pop-up
+- Animasi glitch pada judul ZARIOUS NOTIFY
+- Jam mengikuti format 12 / 24 jam perangkat dengan zona waktu (GMT +7)
+- Dialog konfirmasi saat mengaktifkan / mematikan kunci aplikasi
+- Nama pengguna kini dapat berisi hingga 10 karakter
+- Ikon baru pada tombol kembali ke atas & kotak statistik menu utama
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Pencatatan setelah perekam sempat terputus kini lebih teliti
+- Tombol SALIN pada kartu tanpa teks kini menampilkan pemberitahuan
+- Garis terang di sudut kotak riwayat pembaruan tidak lagi muncul
+- Jarak & ukuran pada beberapa kotak disesuaikan
+- Banyak perbaikan bug lainnya
+
+[3.7]
+[ Zarious Notify v3.7 | Wed, 2 Dec 2026 ]
+
+▼ UPDATES ▼
+- New REPORT A PROBLEM menu to send reports, ideas & feedback straight from the app
+- REPORT & SUPPORT box in the SETTINGS menu
+- The notification filter is now a panel that slides down from behind the header
+- New Zarious Notify logo & logo blue on buttons, charts & pop-ups
+- Glitch animation on the ZARIOUS NOTIFY title
+- Clock follows the device 12 / 24 hour format with the time zone (GMT +7)
+- Confirmation dialog when turning the app lock on / off
+- Usernames can now be up to 10 characters
+- New icons on the back-to-top button & the main menu stat boxes
+
+▼ FIXES & ADJUSTMENTS ▼
+- Recording after the recorder was interrupted is now more precise
+- The COPY button on cards without text now shows a notice
+- The light sliver in the corner of the update log box no longer appears
+- Spacing & sizes in several boxes adjusted
+- Many other bug fixes
+
+[3.6]
+[ Zarious Notify v3.6 | Sel, 1 Des 2026 ]
+
+▼ PEMBARUAN ▼
+- Pilihan bahasa aplikasi: Indonesia & English
+- Filter notifikasi baru berbentuk roda gulir dengan pilihan "Ingat saat masuk"
+- Isi / pesan & gambar pada kartu dapat disembunyikan
+- Kunci aplikasi kini juga melindungi DETAIL NOTIFIKASI & isi yang disembunyikan
+- Dialog konfirmasi saat menggunakan / mengubah nama pengguna
+- Titik merah pada ikon setelan saat pembaruan tersedia
+- Riwayat pembaruan tersedia dalam dua bahasa
+- Jarak, ukuran teks & sudut kotak diseragamkan pada semua menu
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Notifikasi baru tidak lagi terlewat setelah pencatatan sempat terputus
+- Kartu ganda akibat urutan pencatatan yang tertukar saat tersambung kembali tidak lagi terjadi
+- Pop-up pemeriksaan pembaruan kini sesuai penyebabnya
+- Cadangan v3.4 dengan gambar yang hilang kini dapat dipulihkan
+- Menu SETELAN terbuka lebih cepat
+- Baris tanggal pada kartu tidak lagi turun baris
+
+[3.6]
+[ Zarious Notify v3.6 | Tue, 1 Dec 2026 ]
+
+▼ UPDATES ▼
+- App language option: Indonesia & English
+- New scroll-wheel notification filter with a "Remember this filter" option
+- Content / message & images on cards can be hidden
+- The app lock now also protects NOTIFICATION DETAILS & hidden content
+- Confirmation dialog when using / changing the username
+- Red dot on the settings icon when an update is available
+- Update log available in two languages
+- Spacing, text sizes & box corners unified across all menus
+
+▼ FIXES & ADJUSTMENTS ▼
+- New notifications are no longer missed after recording was interrupted
+- Duplicate cards caused by a mixed-up recording order on reconnect no longer occur
+- Update check pop-ups now match the actual cause
+- v3.4 backups with a missing image can now be restored
+- The SETTINGS menu opens faster
+- The date line on cards no longer wraps
+
+[3.5]
+[ Zarious Notify v3.5 | Sen, 30 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Pembaruan aplikasi langsung dari menu SETELAN
+- ANALISA bertambah GRAFIK KATEGORI & GRAFIK APLIKASI & PENGIRIM
+- Kotak HAPUS CACHE baru pada menu SETELAN
+- Pemulihan cadangan memeriksa nama berkas & nama pengguna
+- Aturan NAMA PENGGUNA yang baru
+- KETENTUAN menjadi sembilan butir
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Pesan chat tidak lagi tercatat berulang
+- Banyak perbaikan bug lainnya
+
+[3.5]
+[ Zarious Notify v3.5 | Mon, 30 Nov 2026 ]
+
+▼ UPDATES ▼
+- In-app updates from the SETTINGS menu
+- ANALYSIS gains CATEGORY CHART & APP & SENDER CHART
+- New CLEAR CACHE box in the SETTINGS menu
+- Backup restore now checks the file name & username
+- New USERNAME rules
+- TERMS extended to nine points
+
+▼ FIXES & ADJUSTMENTS ▼
+- Chat messages are no longer recorded repeatedly
+- Many other bug fixes
+
+[3.4]
+[ Zarious Notify v3.4 | Min, 29 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Menu baru ANALISA dengan grafik notifikasi
+- Kunci aplikasi dengan kunci layar perangkat
+- Cadangkan & pulihkan data, termasuk cadangan otomatis harian
+- Perlindungan waktu jika jam perangkat diubah
+- Filter berdasarkan waktu
+- Ikon pembaruan pada menu SETELAN
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[3.4]
+[ Zarious Notify v3.4 | Sun, 29 Nov 2026 ]
+
+▼ UPDATES ▼
+- New ANALYSIS menu with a notification chart
+- App lock using the device screen lock
+- Back up & restore data, including daily automatic backup
+- Time protection if the device clock is changed
+- Filter by time
+- Update icon in the SETTINGS menu
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
+
+[3.3]
+[ Zarious Notify v3.3 | Sab, 28 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Pengamanan tambahan pada berkas ekspor
+- Tampilan baru kotak IMPOR NOTIFIKASI & EKSPOR NOTIFIKASI
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Perbaikan teks & dialog
+
+[3.3]
+[ Zarious Notify v3.3 | Sat, 28 Nov 2026 ]
+
+▼ UPDATES ▼
+- Extra protection for export files
+- New look for the IMPORT NOTIFICATIONS & EXPORT NOTIFICATIONS boxes
+
+▼ FIXES & ADJUSTMENTS ▼
+- Text & dialog fixes
+
+[3.2]
+[ Zarious Notify v3.2 | Sab, 28 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Pencatatan baru dimulai setelah MASUK KE MENU UTAMA
+- Hanya satu berkas ekspor pada satu waktu, lengkap dengan informasinya
+- Zona waktu pengekspor ikut tersimpan pada berkas ekspor
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Banyak perbaikan bug
+
+[3.2]
+[ Zarious Notify v3.2 | Sat, 28 Nov 2026 ]
+
+▼ UPDATES ▼
+- Recording now starts after you ENTER THE MAIN MENU
+- Only one export file at a time, complete with its information
+- The exporter's time zone is saved in the export file
+
+▼ FIXES & ADJUSTMENTS ▼
+- Many bug fixes
+
+[3.1]
+[ Zarious Notify v3.1 | Jum, 27 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Batang gulir pada menu utama lebih halus & tepat
+- KETENTUAN bertambah menjadi enam butir
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Perbaikan teks
+
+[3.1]
+[ Zarious Notify v3.1 | Fri, 27 Nov 2026 ]
+
+▼ UPDATES ▼
+- Smoother & more accurate scrollbar in the main menu
+- TERMS extended to six points
+
+▼ FIXES & ADJUSTMENTS ▼
+- Text fixes
+
+[3.0]
+[ Zarious Notify v3.0 | Jum, 27 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Sapaan pada menu utama bergantian dengan petunjuk ketuk logo
+- TENTANG APLIKASI & KETENTUAN dapat dibaca dari menu utama
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Perbaikan teks & tombol
+
+[3.0]
+[ Zarious Notify v3.0 | Fri, 27 Nov 2026 ]
+
+▼ UPDATES ▼
+- The main menu greeting alternates with a tap-the-logo hint
+- ABOUT THE APP & TERMS can be read from the main menu
+
+▼ FIXES & ADJUSTMENTS ▼
+- Text & button fixes
+
+[2.9]
+[ Zarious Notify v2.9 | Kam, 26 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Pencatatan berhenti saat ada syarat yang dimatikan
+- Ketuk logo untuk membuka TENTANG APLIKASI
+- KETENTUAN menjadi lima butir
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[2.9]
+[ Zarious Notify v2.9 | Thu, 26 Nov 2026 ]
+
+▼ UPDATES ▼
+- Recording stops when a requirement is turned off
+- Tap the logo to open ABOUT THE APP
+- TERMS extended to five points
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
+
+[2.8]
+[ Zarious Notify v2.8 | Kam, 26 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- KETENTUAN diberi nomor
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Teks & tombol kini tepat di tengah
+- Perbaikan gulir pada menu awal
+
+[2.8]
+[ Zarious Notify v2.8 | Thu, 26 Nov 2026 ]
+
+▼ UPDATES ▼
+- TERMS are now numbered
+
+▼ FIXES & ADJUSTMENTS ▼
+- Texts & buttons are now exactly centred
+- Scrolling fix in the opening menu
+
+[2.7]
+[ Zarious Notify v2.7 | Kam, 26 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Ukuran tampilan seragam pada semua perangkat
+- Menu awal muat dalam satu layar
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Perbaikan gulir & hitung mundur KETENTUAN
+
+[2.7]
+[ Zarious Notify v2.7 | Thu, 26 Nov 2026 ]
+
+▼ UPDATES ▼
+- Uniform display size on all devices
+- The opening menu fits on one screen
+
+▼ FIXES & ADJUSTMENTS ▼
+- Scrolling & TERMS countdown fixes
+
+[2.6]
+[ Zarious Notify v2.6 | Rab, 25 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Tidak Ada
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Perbaikan ejaan & teks
+- Pembersihan bagian yang tidak terpakai
+
+[2.6]
+[ Zarious Notify v2.6 | Wed, 25 Nov 2026 ]
+
+▼ UPDATES ▼
+- None
+
+▼ FIXES & ADJUSTMENTS ▼
+- Spelling & text fixes
+- Removal of unused parts
+
+[2.5]
+[ Zarious Notify v2.5 | Rab, 25 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- KETENTUAN menjadi syarat masuk dengan hitung mundur
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Perbaikan tampilan kotak pada menu awal
+
+[2.5]
+[ Zarious Notify v2.5 | Wed, 25 Nov 2026 ]
+
+▼ UPDATES ▼
+- TERMS become an entry requirement with a countdown
+
+▼ FIXES & ADJUSTMENTS ▼
+- Box display fixes in the opening menu
+
+[2.4]
+[ Zarious Notify v2.4 | Rab, 25 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Deteksi OPTIMISASI menyesuaikan perangkat
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Perbaikan teks TENTANG APLIKASI
+
+[2.4]
+[ Zarious Notify v2.4 | Wed, 25 Nov 2026 ]
+
+▼ UPDATES ▼
+- OPTIMISATION detection adapts to the device
+
+▼ FIXES & ADJUSTMENTS ▼
+- ABOUT THE APP text fixes
+
+[2.3]
+[ Zarious Notify v2.3 | Rab, 25 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Syarat masuk diperiksa setiap detik
+- Tombol MASUK KE MENU UTAMA selalu terlihat
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Perbaikan teks & tampilan menu awal
+
+[2.3]
+[ Zarious Notify v2.3 | Wed, 25 Nov 2026 ]
+
+▼ UPDATES ▼
+- Entry requirements are checked every second
+- The ENTER THE MAIN MENU button is always visible
+
+▼ FIXES & ADJUSTMENTS ▼
+- Opening menu text & display fixes
+
+[2.2]
+[ Zarious Notify v2.2 | Rab, 25 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Menu awal baru dengan kotak syarat yang dapat dibuka
+- Syarat baru OPTIMISASI agar pencatatan tetap berjalan
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[2.2]
+[ Zarious Notify v2.2 | Wed, 25 Nov 2026 ]
+
+▼ UPDATES ▼
+- New opening menu with expandable requirement boxes
+- New OPTIMISATION requirement to keep recording running
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
+
+[2.1]
+[ Zarious Notify v2.1 | Sel, 24 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Nama pengguna & sapaan pada menu utama
+- Tombol filter baru
+- Menu sambutan saat pertama kali membuka
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[2.1]
+[ Zarious Notify v2.1 | Tue, 24 Nov 2026 ]
+
+▼ UPDATES ▼
+- Username & greeting in the main menu
+- New filter button
+- Welcome menu on first launch
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
+
+[2.0]
+[ Zarious Notify v2.0 | Sel, 24 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Menu utama baru dengan kotak statistik & tab impor
+- Gulir cepat & tombol kembali ke atas
+- Status panggilan & baterai ikut tercatat
+- Daftar aplikasi yang dikenali bertambah
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[2.0]
+[ Zarious Notify v2.0 | Tue, 24 Nov 2026 ]
+
+▼ UPDATES ▼
+- New main menu with statistic boxes & an import tab
+- Fast scrolling & a back-to-top button
+- Call & battery state are now recorded
+- More recognised apps
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
+
+[1.9]
+[ Zarious Notify v1.9 | Sel, 24 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Kategori bertambah menjadi sembilan
+- STATUS IMPOR pada notifikasi hasil impor
+- Panduan diperbarui
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[1.9]
+[ Zarious Notify v1.9 | Tue, 24 Nov 2026 ]
+
+▼ UPDATES ▼
+- Categories extended to nine
+- IMPORT STATUS on imported notifications
+- Guide updated
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
+
+[1.8]
+[ Zarious Notify v1.8 | Sen, 23 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Tidak Ada
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Perbaikan teks panduan & pop-up
+
+[1.8]
+[ Zarious Notify v1.8 | Mon, 23 Nov 2026 ]
+
+▼ UPDATES ▼
+- None
+
+▼ FIXES & ADJUSTMENTS ▼
+- Guide & pop-up text fixes
+
+[1.7]
+[ Zarious Notify v1.7 | Sen, 23 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- KONDISI PERANGKAT menjadi KONDISI LAYAR
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Perbaikan teks panduan
+
+[1.7]
+[ Zarious Notify v1.7 | Mon, 23 Nov 2026 ]
+
+▼ UPDATES ▼
+- DEVICE STATE becomes SCREEN STATE
+
+▼ FIXES & ADJUSTMENTS ▼
+- Guide text fixes
+
+[1.6]
+[ Zarious Notify v1.6 | Sen, 23 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Menu PANDUAN pada DETAIL NOTIFIKASI
+- Hitungan detik untuk notifikasi yang baru masuk
+- Jumlah notifikasi per aplikasi diperbarui langsung
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[1.6]
+[ Zarious Notify v1.6 | Mon, 23 Nov 2026 ]
+
+▼ UPDATES ▼
+- GUIDE menu in NOTIFICATION DETAILS
+- Seconds counter for newly received notifications
+- Notification count per app updates instantly
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
+
+[1.5]
+[ Zarious Notify v1.5 | Sen, 23 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- MODE NOTIFIKASI & VOLUME NOTIFIKASI
+- Foto profil pengirim pada DETAIL NOTIFIKASI
+- Jumlah notifikasi per aplikasi
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Deteksi getar pada perangkat Xiaomi / POCO
+
+[1.5]
+[ Zarious Notify v1.5 | Mon, 23 Nov 2026 ]
+
+▼ UPDATES ▼
+- NOTIFICATION MODE & NOTIFICATION VOLUME
+- Sender profile photo in NOTIFICATION DETAILS
+- Notification count per app
+
+▼ FIXES & ADJUSTMENTS ▼
+- Vibration detection on Xiaomi / POCO devices
+
+[1.4]
+[ Zarious Notify v1.4 | Sen, 23 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Mode suara & kondisi perangkat ikut tercatat
+- SEJAK DITERIMA diperbarui setiap menit
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[1.4]
+[ Zarious Notify v1.4 | Mon, 23 Nov 2026 ]
+
+▼ UPDATES ▼
+- Sound mode & device state are now recorded
+- SINCE RECEIVED updates every minute
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
+
+[1.3]
+[ Zarious Notify v1.3 | Sen, 23 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Salin teks & simpan gambar dari DETAIL NOTIFIKASI
+- Tombol untuk membuka aplikasi pengirim
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[1.3]
+[ Zarious Notify v1.3 | Mon, 23 Nov 2026 ]
+
+▼ UPDATES ▼
+- Copy text & save images from NOTIFICATION DETAILS
+- Button to open the sending app
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
+
+[1.2]
+[ Zarious Notify v1.2 | Min, 22 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Menu DETAIL NOTIFIKASI
+- Kategori aplikasi
+- Berkas ekspor dapat dibagikan
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[1.2]
+[ Zarious Notify v1.2 | Sun, 22 Nov 2026 ]
+
+▼ UPDATES ▼
+- NOTIFICATION DETAILS menu
+- App categories
+- Export files can be shared
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
+
+[1.1]
+[ Zarious Notify v1.1 | Min, 22 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Ekspor & impor notifikasi ke perangkat lain
+- Tampilan kartu notifikasi baru
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[1.1]
+[ Zarious Notify v1.1 | Sun, 22 Nov 2026 ]
+
+▼ UPDATES ▼
+- Export & import notifications to another device
+- New notification card look
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
+
+[1.0]
+[ Zarious Notify v1.0 | Min, 22 Nov 2026 ]
+
+▼ PEMBARUAN ▼
+- Rilis pertama
+- Mencatat semua notifikasi yang masuk, lengkap dengan waktu, aplikasi, isi & gambar
+- Pencarian, filter & hapus
+- Tema terang & gelap
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Tidak Ada
+
+[1.0]
+[ Zarious Notify v1.0 | Sun, 22 Nov 2026 ]
+
+▼ UPDATES ▼
+- First release
+- Records every incoming notification, complete with time, app, content & images
+- Search, filter & delete
+- Light & dark themes
+
+▼ FIXES & ADJUSTMENTS ▼
+- None
