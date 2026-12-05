@@ -16,7 +16,7 @@ Zarious Notify v4.0 tersedia, unduh sekarang
 [ Pesan Dari Developer ]
 Zarious Notify sangat membutuhkan saran & masukan dari kamu, semua saran & masukan kamu akan dipertimbangkan untuk diterapkan ke dalam versi selanjutnya
 
-Jika kamu menemukan bug / masalah, silakan laporkan di dalam menu LAPORKAN MASALAH, pengecekan akan dilakukan & akan langsung diperbaiki pada pembaruan versi selanjutnya
+Jika kamu menemukan Bug / Masalah, silakan laporkan di dalam menu LAPORKAN MASALAH, pengecekan akan dilakukan & akan langsung diperbaiki pada pembaruan versi selanjutnya
 
 Terima kasih banyak, buat para pengguna setia Zarious Notify
 
@@ -34,7 +34,7 @@ Zarious Notify v4.0 is available, download now
 [ Message From the Developer ]
 Zarious Notify really needs your suggestions & feedback, all of your suggestions & feedback will be considered for the next version
 
-If you find a bug / problem, please report it in the REPORT A PROBLEM menu, it will be checked & fixed right away in the next version update
+If you find a Bug / Problem, please report it in the REPORT A PROBLEM menu, it will be checked & fixed right away in the next version update
 
 Thank you very much, to all loyal Zarious Notify users
 
