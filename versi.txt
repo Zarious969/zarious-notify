@@ -50,7 +50,11 @@ Zarious Notify v4.0 is available, download now
 === AKHIR NOTIFIKASI PEMBARUAN ===
 
 === PESAN INDONESIA ===
+NOTIFIKASI PERCOBAAN
+Ini hanya notifikasi percobaan
 === PESAN INGGRIS ===
+TESTING NOTIFICATIONS
+It's just testing notifications
 === AKHIR PESAN ===
 
 [4.0]
