@@ -5,7 +5,7 @@ ukuran=908444
 
 === PENGUMUMAN INDONESIA ===
 [ Versi Baru Tersedia ]
-Zarious Notify v4.1 tersedia, unduh sekarang
+Zarious Notify v4.1 telah tersedia, unduh sekarang di dalam menu SETELAN & nikmati fitur terbarunya
 
 [ Bocoran Pembaruan Selanjutnya ]
 - Akan ada lebih banyak fitur menarik
@@ -23,7 +23,7 @@ Terima kasih banyak, buat para pengguna setia Zarious Notify
 - Zarious DEV -
 === PENGUMUMAN INGGRIS ===
 [ New Version Available ]
-Zarious Notify v4.1 is available, download now
+Zarious Notify v4.1 is now available, download it now in the SETTINGS menu & enjoy its latest features
 
 [ Sneak Peek of the Next Update ]
 - There will be more interesting features
@@ -43,10 +43,10 @@ Thank you very much, to all loyal Zarious Notify users
 
 === NOTIFIKASI PEMBARUAN INDONESIA ===
 VERSI BARU TERSEDIA
-Unduh v4.1 sekarang juga, dengan mengetuk notifikasi ini
+Unduh v4.1 sekarang juga, dengan mengetuk notifikasi ini & nikmati fitur terbarunya
 === NOTIFIKASI PEMBARUAN INGGRIS ===
 NEW VERSION AVAILABLE
-Download v4.1 right now, by tapping this notification
+Download v4.1 right now, by tapping this notification & enjoy its latest features
 === AKHIR NOTIFIKASI PEMBARUAN ===
 
 === PESAN SEKALI ===
