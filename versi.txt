@@ -1,11 +1,11 @@
-versi=4.0
-kode=32
-sha256=e52501598e9eecfe05d11ac0600929aa6eb56967a0fc213aca5955304224ecdb
-ukuran=859292
+versi=4.1
+kode=33
+sha256=2211c2ce979561de15abaa6ba48a3ac01769919dc8830e0cb1cd4fac5d803fc5
+ukuran=908444
 
 === PENGUMUMAN INDONESIA ===
 [ Versi Baru Tersedia ]
-Zarious Notify v4.0 tersedia, unduh sekarang
+Zarious Notify v4.1 tersedia, unduh sekarang
 
 [ Bocoran Pembaruan Selanjutnya ]
 - Akan ada lebih banyak fitur menarik
@@ -23,7 +23,7 @@ Terima kasih banyak, buat para pengguna setia Zarious Notify
 - Zarious DEV -
 === PENGUMUMAN INGGRIS ===
 [ New Version Available ]
-Zarious Notify v4.0 is available, download now
+Zarious Notify v4.1 is available, download now
 
 [ Sneak Peek of the Next Update ]
 - There will be more interesting features
@@ -43,19 +43,127 @@ Thank you very much, to all loyal Zarious Notify users
 
 === NOTIFIKASI PEMBARUAN INDONESIA ===
 VERSI BARU TERSEDIA
-Unduh v4.0 sekarang juga, dengan mengetuk notifikasi ini
+Unduh v4.1 sekarang juga, dengan mengetuk notifikasi ini
 === NOTIFIKASI PEMBARUAN INGGRIS ===
 NEW VERSION AVAILABLE
-Download v4.0 right now, by tapping this notification
+Download v4.1 right now, by tapping this notification
 === AKHIR NOTIFIKASI PEMBARUAN ===
 
-=== PESAN INDONESIA ===
-=== PESAN INGGRIS ===
-=== AKHIR PESAN ===
+=== PESAN SEKALI ===
+MULAI:
+SAMPAI:
+JAM:
+UNTUK:
+BUKA:
+SENYAP:
+LOGO:
+=== PESAN SEKALI INDONESIA ===
+=== PESAN SEKALI INGGRIS ===
+=== AKHIR PESAN SEKALI ===
+
+=== PESAN BERULANG ===
+JARAK:
+MULAI:
+SAMPAI:
+JAM:
+UNTUK:
+BUKA:
+SENYAP:
+LOGO:
+=== PESAN BERULANG INDONESIA ===
+=== PESAN BERULANG INGGRIS ===
+=== AKHIR PESAN BERULANG ===
+
+=== SAKELAR ===
+BATAS HURUF PENCARIAN:
+TEMPAT SAMPAH:
+DETAIL NOTIFIKASI:
+PANDUAN DETAIL NOTIFIKASI:
+ANALISA NOTIFIKASI:
+EKSPOR & IMPOR:
+CADANGKAN & PULIHKAN:
+BATAS HURUF NAMA PENGGUNA:
+KIRIM LAPORAN:
+JEDA LAPORAN:
+TOMBOL DUKUNGAN:
+TAUTAN DUKUNGAN:
+PINTASAN HEADSET:
+CEK PEMBARUAN:
+JEDA BACA:
+JEDA CEK SAAT DIBUKA:
+NOTIFIKASI PEMBARUAN:
+NOTIFIKASI PENCATATAN TERHENTI:
+TOMBOL TOA:
+KUNCI SETELAN:
+JEDA TERAKHIR TERLIHAT:
+=== AKHIR SAKELAR ===
+
+[4.1]
+[ Zarious Notify v4.1 | Min, 6 Des 2026 ]
+[ Versi Terbaru ]
+
+▼ PEMBARUAN ▼
+- Tombol TEMPAT SAMPAH baru di kiri bawah menu utama untuk melihat notifikasi yang sudah dihapus & memulihkannya dengan menggeser kartu ke kanan / kiri
+- Kotak STATUS NOTIFIKASI baru pada DETAIL NOTIFIKASI, notifikasi yang ditarik oleh aplikasi / pengirimnya kini terdeteksi & mendapat tanda merah pada logo aplikasinya
+- Dua deteksi baru pada DETAIL NOTIFIKASI: PERANGKAT AUDIO & KONDISI JARINGAN
+- Kotak STATUS PENGHAPUSAN kini ada di setiap DETAIL NOTIFIKASI, menggantikan STATUS IMPOR
+- Tanda pada kartu kini dilepas dengan menggeser kartu sekali lagi
+- Notifikasi baru kini muncul dengan animasi saat daftar berada di paling atas
+- Kartu kini menghilang dengan animasi saat notifikasi dihapus / dipulihkan
+- Zarious Notify kini dapat mengirim notifikasi pesan dari developer & kategori notifikasinya kini terbagi menjadi Pengingat Aplikasi & Pesan Developer
+- Angka pada kotak GRAFIK NOTIFIKASI kini berganti dengan hitungan naik / turun
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Pesan yang sama kini tidak lagi tercatat dua kali
+- Kunci aplikasi kini juga melindungi TEMPAT SAMPAH
+- Label SUDAH DIHAPUS DARI ZARIOUS NOTIFY kini bernama DIHAPUS DARI ZARIOUS NOTIFY
+- Keterangan titik grafik pada mode BULAN & TAHUN kini dua baris
+- Ikon Aplikasi Lainnya & Pengirim Lainnya pada ANALISA NOTIFIKASI diperbarui
+- Empat tombol bulat di menu awal diperkecil
+- Titik merah pada tombol toa kini padam saat tombol diketuk
+- Batas pencarian kini 10 huruf
+- Jarak geser untuk menandai kartu disesuaikan
+- Kotak IMPOR NOTIFIKASI kini tertutup saat berpindah dari tab NOTIFIKASI IMPOR
+- Sisa pemulihan, impor & ekspor yang terputus kini dibersihkan di latar sehingga aplikasi langsung terbuka
+- Teks notifikasi VERSI BARU TERSEDIA diperbarui
+- Animasi tanda PEMBARUAN TERSEDIA, kilap memuat & contoh notifikasi di SETELAN disesuaikan
+- Isi PANDUAN diperbarui & diurutkan ulang
+- Perbaikan bug lainnya
+
+[4.1]
+[ Zarious Notify v4.1 | Sun, 6 Dec 2026 ]
+[ Latest Version ]
+
+▼ UPDATES ▼
+- New TRASH button at the bottom left of the main menu to view deleted notifications & restore them by swiping a card right / left
+- New NOTIFICATION STATUS box in NOTIFICATION DETAILS, notifications withdrawn by their app / sender are now detected & get a red mark on their app logo
+- Two new detections in NOTIFICATION DETAILS: AUDIO DEVICE & NETWORK STATE
+- The DELETION STATUS box is now in every NOTIFICATION DETAILS, replacing IMPORT STATUS
+- A mark on a card is now removed by swiping the card once more
+- New notifications now appear with an animation while the list is at the very top
+- Cards now disappear with an animation when a notification is deleted / restored
+- Zarious Notify can now send message notifications from the developer & its notification categories are now split into App Reminders & Developer Messages
+- The numbers in the NOTIFICATION CHART box now change by counting up / down
+
+▼ FIXES & ADJUSTMENTS ▼
+- The same message is no longer recorded twice
+- The app lock now also protects TRASH
+- The ALREADY DELETED FROM ZARIOUS NOTIFY label is now named DELETED FROM ZARIOUS NOTIFY
+- The chart point caption in MONTH & YEAR modes is now two lines
+- The Other Apps & Other Senders icons in NOTIFICATION ANALYSIS updated
+- The four round buttons in the opening menu made smaller
+- The red dot on the megaphone button now goes out when the button is tapped
+- The search limit is now 10 characters
+- The swipe distance for marking a card adjusted
+- The IMPORT NOTIFICATIONS box now closes when leaving the IMPORTED tab
+- Leftovers of an interrupted restore, import & export are now cleaned up in the background so the app opens at once
+- The NEW VERSION AVAILABLE notification text updated
+- The UPDATE AVAILABLE sign animation, the loading shine & the sample notification in SETTINGS adjusted
+- GUIDE content updated & reordered
+- Other bug fixes
 
 [4.0]
 [ Zarious Notify v4.0 | Sab, 5 Des 2026 ]
-[ Versi Terbaru ]
 
 ▼ PEMBARUAN ▼
 - Empat tombol bulat baru di menu awal: ganti bahasa, ganti tema, LAPORKAN MASALAH & pengumuman
@@ -88,7 +196,6 @@ Download v4.0 right now, by tapping this notification
 
 [4.0]
 [ Zarious Notify v4.0 | Sat, 5 Dec 2026 ]
-[ Latest Version ]
 
 ▼ UPDATES ▼
 - Four new round buttons in the opening menu: change language, change theme, REPORT A PROBLEM & announcement
