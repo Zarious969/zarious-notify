@@ -43,18 +43,14 @@ Thank you very much, to all loyal Zarious Notify users
 
 === NOTIFIKASI PEMBARUAN INDONESIA ===
 VERSI BARU TERSEDIA
-Zarious Notify v4.0 tersedia, unduh sekarang
+Unduh v4.0 sekarang juga, dengan mengetuk notifikasi ini
 === NOTIFIKASI PEMBARUAN INGGRIS ===
 NEW VERSION AVAILABLE
-Zarious Notify v4.0 is available, download now
+Download v4.0 right now, by tapping this notification
 === AKHIR NOTIFIKASI PEMBARUAN ===
 
 === PESAN INDONESIA ===
-VERSI BARU TERSEDIA
-Ini hanya notifikasi percobaan
 === PESAN INGGRIS ===
-NEW VERSION AVAILABLE
-It's just testing notifications
 === AKHIR PESAN ===
 
 [4.0]
