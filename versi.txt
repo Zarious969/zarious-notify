@@ -1,11 +1,11 @@
-versi=4.1
-kode=33
-sha256=2211c2ce979561de15abaa6ba48a3ac01769919dc8830e0cb1cd4fac5d803fc5
-ukuran=908444
+versi=4.2
+kode=34
+sha256=8f08ec4a389be13850b59f744c3a71fe0c6898d180a98c9e89637a19100432b5
+ukuran=924828
 
 === PENGUMUMAN INDONESIA ===
 [ Versi Baru Tersedia ]
-Zarious Notify v4.1 telah tersedia, unduh sekarang di dalam menu SETELAN & nikmati fitur terbarunya
+Zarious Notify v4.2 telah tersedia, unduh sekarang di dalam menu SETELAN & nikmati fitur terbarunya
 
 [ Bocoran Pembaruan Selanjutnya ]
 - Akan ada lebih banyak fitur menarik
@@ -23,7 +23,7 @@ Terima kasih banyak, buat para pengguna setia Zarious Notify
 - Zarious DEV -
 === PENGUMUMAN INGGRIS ===
 [ New Version Available ]
-Zarious Notify v4.1 is now available, download it now in the SETTINGS menu & enjoy its latest features
+Zarious Notify v4.2 is now available, download it now in the SETTINGS menu & enjoy its latest features
 
 [ Sneak Peek of the Next Update ]
 - There will be more interesting features
@@ -43,10 +43,10 @@ Thank you very much, to all loyal Zarious Notify users
 
 === NOTIFIKASI PEMBARUAN INDONESIA ===
 VERSI BARU TERSEDIA
-Unduh v4.1 sekarang juga, dengan mengetuk notifikasi ini & nikmati fitur terbarunya
+Unduh v4.2 sekarang juga, dengan mengetuk notifikasi ini & nikmati fitur terbarunya
 === NOTIFIKASI PEMBARUAN INGGRIS ===
 NEW VERSION AVAILABLE
-Download v4.1 right now, by tapping this notification & enjoy its latest features
+Download v4.2 right now, by tapping this notification & enjoy its latest features
 === AKHIR NOTIFIKASI PEMBARUAN ===
 
 === PESAN SEKALI ===
@@ -76,6 +76,7 @@ LOGO:
 
 === SAKELAR ===
 BATAS HURUF PENCARIAN:
+DITARIK:
 TEMPAT SAMPAH:
 DETAIL NOTIFIKASI:
 PANDUAN DETAIL NOTIFIKASI:
@@ -98,9 +99,80 @@ KUNCI SETELAN:
 JEDA TERAKHIR TERLIHAT:
 === AKHIR SAKELAR ===
 
+[4.2]
+[ Zarious Notify v4.2 | Sel, 8 Des 2026 ]
+[ Versi Terbaru ]
+
+▼ PEMBARUAN ▼
+- Bar baru di bagian bawah menu utama, ANALISA NOTIFIKASI & SETELAN untuk berpindah ke DITARIK, TEMPAT SAMPAH, menu utama, ANALISA NOTIFIKASI & SETELAN
+- Menu DITARIK baru untuk melihat notifikasi yang ditarik oleh aplikasi / pengirimnya
+- Fitur pilih banyak baru: tahan kartu selama 1 detik untuk memilih beberapa notifikasi sekaligus, lalu pilih semua, tandai / lepas tanda, hapus / pulihkan
+- Tombol PULIHKAN baru pada DETAIL NOTIFIKASI di TEMPAT SAMPAH, menggantikan geser kartu
+- Tombol headset di menu utama kini berada di kanan atas, tombol TEMPAT SAMPAH & SETELAN kini berada di bar
+- Kotak HAPUS CACHE kini berbentuk orbit dengan tambahan Data Utama
+- Getaran kini terasa saat menandai, melepas tanda & memulai pilih banyak
+- Logo filter, logo tandai & logo headset diperbarui, logo filter & logo tandai kini terisi saat aktif
+- Animasi baru saat berpindah menu di bar & saat isi daftar berganti
+- Logo notifikasi yang ditarik diperbarui
+
+▼ PERBAIKAN & PENYESUAIAN ▼
+- Kunci aplikasi kini melindungi saat membuka aplikasi, kembali dari aplikasi lain, TEMPAT SAMPAH & SETELAN, tidak lagi pada DETAIL NOTIFIKASI & ANALISA NOTIFIKASI
+- Tiga kotak di atas menu utama dihilangkan, ANALISA NOTIFIKASI kini dibuka lewat bar
+- Beberapa tombol yang tidak tersedia kini tidak lagi redup & menampilkan pop-up saat diketuk
+- Tombol yang tidak aktif kini ditandai dengan coretan
+- Tombol kembali kini mengarah ke NOTIFIKASI SAYA terlebih dahulu sebelum keluar dari aplikasi
+- Jumlah notifikasi pada kartu kini mengikuti menu yang sedang dibuka
+- Pop-up baru saat notifikasi gagal dihapus, ditandai, dilepas tandanya / dipulihkan
+- Titik merah & bar kini memiliki bayangan
+- Pop-up baru saat mengetuk planet yang redup pada GRAFIK APLIKASI & PENGIRIM
+- Kotak pada GRAFIK NOTIFIKASI kini berganti setiap 3 detik
+- Contoh notifikasi di SETELAN kini berganti di tempat
+- Posisi tombol toa disesuaikan
+- Tampilan saat daftar kosong kini berada di tengah
+- Pesan yang sama dalam 5 detik kini tercatat satu kali
+- Tombol KIRIM LAPORAN kini bertuliskan SEDANG MENGIRIM saat laporan dikirim
+- Tombol headset melayang di menu SETELAN dihilangkan
+- Beberapa teks pada SETELAN & PANDUAN diperbarui
+- Perbaikan bug lainnya
+
+[4.2]
+[ Zarious Notify v4.2 | Tue, 8 Dec 2026 ]
+[ Latest Version ]
+
+▼ UPDATES ▼
+- New bar at the bottom of the main menu, NOTIFICATION ANALYSIS & SETTINGS to move to WITHDRAWN, TRASH, the main menu, NOTIFICATION ANALYSIS & SETTINGS
+- New WITHDRAWN menu to view notifications withdrawn by their app / sender
+- New multi-select feature: hold a card for 1 second to select several notifications at once, then select all, mark / unmark, delete / restore
+- New RESTORE button in NOTIFICATION DETAILS in TRASH, replacing the card swipe
+- The headset button in the main menu is now at the top right, the TRASH & SETTINGS buttons are now in the bar
+- The CLEAR CACHE box is now an orbit with Main Data added
+- A vibration is now felt when marking, unmarking & starting multi-select
+- The filter logo, mark logo & headset logo updated, the filter logo & mark logo are now filled while active
+- New animation when moving between menus in the bar & when the list content changes
+- The withdrawn notification logo updated
+
+▼ FIXES & ADJUSTMENTS ▼
+- The app lock now protects opening the app, returning from another app, TRASH & SETTINGS, no longer NOTIFICATION DETAILS & NOTIFICATION ANALYSIS
+- The three boxes at the top of the main menu removed, NOTIFICATION ANALYSIS is now opened from the bar
+- Some unavailable buttons are no longer dimmed & show a pop-up when tapped
+- Inactive buttons are now marked with a strike
+- The back button now leads to MY NOTIFICATIONS first before leaving the app
+- The notification count on a card now follows the menu being opened
+- New pop-up when a notification fails to be deleted, marked, unmarked / restored
+- The red dots & the bar now have a shadow
+- New pop-up when tapping a dimmed planet in APP & SENDER CHART
+- The boxes in NOTIFICATION CHART now switch every 3 seconds
+- The sample notification in SETTINGS now changes in place
+- The megaphone button position adjusted
+- The empty list display is now centred
+- The same message within 5 seconds is now recorded once
+- The SEND REPORT button now reads SENDING while a report is being sent
+- The floating headset button in the SETTINGS menu removed
+- Several texts in SETTINGS & GUIDE updated
+- Other bug fixes
+
 [4.1]
 [ Zarious Notify v4.1 | Min, 6 Des 2026 ]
-[ Versi Terbaru ]
 
 ▼ PEMBARUAN ▼
 - Tombol TEMPAT SAMPAH baru di kiri bawah menu utama untuk melihat notifikasi yang sudah dihapus & memulihkannya dengan menggeser kartu ke kanan / kiri
@@ -132,7 +204,6 @@ JEDA TERAKHIR TERLIHAT:
 
 [4.1]
 [ Zarious Notify v4.1 | Sun, 6 Dec 2026 ]
-[ Latest Version ]
 
 ▼ UPDATES ▼
 - New TRASH button at the bottom left of the main menu to view deleted notifications & restore them by swiping a card right / left
