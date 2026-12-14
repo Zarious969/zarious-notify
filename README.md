@@ -4,19 +4,19 @@ Zarious Notify adalah aplikasi latar belakang ringan khusus Android, yang mencat
 
 ## Fitur
 
-- Mencatat semua notifikasi yang masuk tanpa menggunakan internet sama sekali & tetap tersimpan walau notifikasinya sudah dihapus oleh kamu / pengirimnya
+- Mencatat semua riwayat notifikasi yang masuk tanpa menggunakan internet sama sekali & akan tetap tersimpan walau notifikasinya sudah ditarik kembali oleh pengirimnya
 - Cari, Filter & Tandai notifikasi
 - Analisa & Grafik notifikasi
 - Cadangkan & Pulihkan, Ekspor & Impor
 - Kunci Aplikasi & Larang Tangkapan Layar
 - Tema Gelap & Terang, Bahasa Indonesia & Inggris
-- Cek fitur menarik lainnya di dalam Aplikasi
+- Cek fitur menarik lainnya di dalam Aplikasi (Fitur akan terus ditambah, dikembangkan & diperbarui dalam versi mendatang)
 
 ## Keamanan & Privasi
 
-- Semua catatan notifikasi disimpan hanya di perangkat kamu, kecuali kamu ekspor & mengirimkan berkas ekspornya ke orang lain
-- Internet hanya dipakai untuk memeriksa & mengunduh pembaruan, memuat riwayat versi & pengumuman, serta mengirim laporan yang kamu kirim sendiri
-- Untuk saat ini, Zarious Notify masih 100% gratis tanpa iklan & tanpa login dengan akun apa pun
+- Semua riwayat catatan notifikasi hanya disimpan di perangkat kamu, kecuali kamu mengekspornya & membagikan berkas ekspor tersebut ke orang lain
+- Internet hanya digunakan untuk seluruh menu AKUN EMAIL, menyimpan Nama Pengguna ke Email kamu, menyimpan Setelan Aplikasi ke Email kamu, menyimpan Fitur Berbayar ke Email kamu, menyimpan Fitur Mendatang ke Email kamu, 
+memeriksa Versi Terbaru, mengunduh Versi Terbaru, memuat Riwayat Versi, memuat Pengumuman Terbaru & mengirim Laporan dari menu LAPORKAN MASALAH
 
 ## Cara Pasang
 
@@ -45,19 +45,19 @@ Zarious Notify is a lightweight background app exclusively for Android, which re
 
 ## Features
 
-- Records all incoming notifications without using the internet at all & kept even after the notification is deleted by you / its sender
+- Records all incoming notification history without using the internet at all & will stay saved even if the notification has been withdrawn by its sender
 - Search, Filter & Mark notifications
 - Notification Analysis & Charts
 - Backup & Restore, Export & Import
 - App Lock & Block Screen Capture
 - Dark & Light Themes, Indonesian & English
-- Check out other interesting features inside the App
+- Check out other interesting features inside the App (Features will keep being added, developed & updated in upcoming versions)
 
 ## Security & Privacy
 
-- All notification records are stored only on your device, unless you export & send the export file to someone else
-- The internet is only used to check for & download updates, load the version log & announcements, and send reports you submit yourself
-- For now, Zarious Notify is still 100% free with no ads & no login with any account
+- All notification record history is only stored on your device, unless you export it & share that export file with other people
+- Internet is only used for the entire EMAIL ACCOUNT menu, storing your Username to your Email, storing App Settings to your Email, storing Paid Features to your Email, storing Upcoming Features to your Email, checking the 
+Latest Version, downloading the Latest Version, loading Version History, loading the Latest Announcements & sending Reports from the REPORT A PROBLEM menu
 
 ## How to Install
 
