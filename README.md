@@ -20,10 +20,10 @@ Zarious Notify adalah aplikasi latar belakang ringan khusus Android, yang mencat
 
 ## Cara Pasang
 
-1. Unduh zarious-notify-v(latest version).apk (Rekomendasi Android 13+)
+1. Unduh zarious-notify-v(versi terbaru).apk (Rekomendasi Android 13+)
 2. Izinkan pasang Aplikasi dari browser bila diminta Android
 3. Matikan Play Protect untuk pertama kali pasang, setelah itu nyalakan kembali
-4. Pasang Aplikasi zarious-notify-v(latest version).apk yang sudah terunduh
+4. Pasang Aplikasi zarious-notify-v(versi terbaru).apk yang sudah terunduh
 5. Pembaruan selanjutnya bisa langsung dipasang dari dalam Aplikasi
 
 ## Laporan & Dukungan
