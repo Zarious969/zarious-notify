@@ -20,10 +20,10 @@ Zarious Notify adalah aplikasi latar belakang ringan khusus Android, yang mencat
 
 ## Cara Pasang
 
-1. Buka halaman Releases di repo ini
-2. Unduh berkas zarious-notify-v(versi).apk dari rilis terbaru
-3. Pasang di perangkat Android 10 ke atas (lebih optimal di Android 13 ke atas)
-4. Mungkin harus mematikan Play Protect untuk pertama kali pasang, setelah itu nyalakan kembali
+1. Unduh zarious-notify-v(latest version).apk (Rekomendasi Android 13+)
+2. Izinkan pasang Aplikasi dari browser bila diminta Android
+3. Matikan Play Protect untuk pertama kali pasang, setelah itu nyalakan kembali
+4. Pasang Aplikasi zarious-notify-v(latest version).apk yang sudah terunduh
 5. Pembaruan selanjutnya bisa langsung dipasang dari dalam Aplikasi
 
 ## Laporan & Dukungan
@@ -55,11 +55,11 @@ Zarious Notify is a lightweight background app made specifically for Android, wh
 
 ## How to Install
 
-1. Open the Releases page in this repo
-2. Download the zarious-notify-v(version).apk file from the latest release
-3. Install it on an Android 10 or higher device (more optimal on Android 13 or higher)
-4. You may need to turn off Play Protect for the first install, then turn it back on afterwards
-5. Future Updates can be installed directly from inside the App
+1. Download zarious-notify-v(latest version).apk (Android 13+ recommended)
+2. Allow installing the App from your browser if Android asks
+3. Turn off Play Protect for the first install, then turn it back on
+4. Install the downloaded zarious-notify-v(latest version).apk
+5. Future updates can be installed directly from inside the App
 
 ## Reports & Support
 
