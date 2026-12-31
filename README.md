@@ -14,8 +14,9 @@ Zarious Notify adalah aplikasi latar belakang ringan khusus Android, yang mencat
 
 ## Keamanan & Privasi
 
-- Semua riwayat catatan notifikasi hanya disimpan di perangkat kamu, kecuali kamu mengekspornya & membagikan berkas ekspor tersebut ke orang lain
-- Internet hanya digunakan untuk seluruh menu AKUN EMAIL, menyimpan Nama Pengguna, Setelan Aplikasi, Fitur Aktivasi PRO & Fitur Mendatang ke Email kamu, lalu memeriksa / mengunduh Versi Terbaru, memuat Pengumuman & Riwayat Versi, serta mengirim Laporan / Saran & Masukan
+- Semua Riwayat Catatan Notifikasi kamu tidak akan pernah ikut terkirim ke mana pun, kecuali kamu mengekspornya & membagikan berkas ekspor tersebut ke pengguna lain
+- Internet hanya digunakan untuk seluruh menu AKUN EMAIL, menyimpan Nama Pengguna, Setelan Aplikasi & Status Paket PRO ke Email kamu, lalu memeriksa Versi, Bekas Ekspor & Cadangan, mengunduh Versi Terbaru, memuat Pengumuman & Riwayat Versi, serta mengirim Laporan / Saran & Masukan
+- Cek KETENTUAN lainnya di dalam Aplikasi
 
 ## Cara Pasang
 
@@ -44,12 +45,13 @@ Zarious Notify is a lightweight background app made specifically for Android, wh
 - Notification Analysis
 - Dark & Light Themes, Indonesian & English Languages
 - App Lock & Block Screen Capture
-- Check out other interesting features inside the App (Features will keep being added, developed & updated in upcoming versions)
+- Check out other interesting features in the App (Features will keep being added, developed & updated in upcoming versions)
 
 ## Security & Privacy
 
-- All notification record history is only stored on your device, unless you export it & share that export file with other people
-- Internet is only used for the entire EMAIL ACCOUNT menu, storing your Username, App Settings, PRO Activation Feature & Upcoming Features to your Email, then checking / downloading the Latest Version, loading Announcements & Version Log, as well as sending Reports / Ideas & Feedback
+- Your Notification Record Log will never be sent anywhere, unless your export it & share that export file with other users
+- Internet is only used for the entire EMAIL ACCOUNT menu, saving your Username, App Settings & PRO Bundle Status to your Email, then checking the Version, Export & Backup Files, downloading the Latest Version, loading Announcements & Version Log, and sending Reports / Ideas & Feedback
+- Check the other TERMS in the App
 
 ## How to Install
 
