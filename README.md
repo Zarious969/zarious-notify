@@ -1,4 +1,4 @@
-# ZARIOUS NOTIFY [ ID / en ]
+# Zarious Notify [ ID / en ]
 
 Zarious Notify adalah aplikasi latar belakang ringan khusus Android, yang mencatat seluruh notifikasi yang masuk ke perangkat kamu & dilengkapi dengan fitur deteksi real-time yang akan terus diperbarui
 
@@ -33,7 +33,7 @@ Zarious Notify adalah aplikasi latar belakang ringan khusus Android, yang mencat
 
 ---
 
-# ZARIOUS NOTIFY [ id / EN ]
+# Zarious Notify [ id / EN ]
 
 Zarious Notify is a lightweight background app made specifically for Android, which records all notifications that come into your device & is equipped with a real time detection feature that will keep being updated
 
